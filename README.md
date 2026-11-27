@@ -1,39 +1,32 @@
 # KAMI Rangkai untuk Android
 
-APK **versi percubaan 0.27.0+40** untuk keluarga, minimum **Android 7**. Saiz fail **69 MB** (68,961,250 bait).
+APK percubaan **0.27.0+40** tersedia untuk Android 7 atau lebih baharu. Jika anda memasang KAMI Rangkai melalui Google Play, buka penyenaraian yang sama di Play Store untuk mendapatkan kemas kini rasmi.
 
-**Status penerbitan 23 Oktober 2026:** prerelease 0.27.0+40 diterbitkan pada **20:06:27 MYT/SGT**. Website 1.31.6 dan pautan APK disahkan live. Metadata awam ketika pemeriksaan awal ialah 737/40; source kini diselaraskan kepada 738/40 selepas Alpha 738 disahkan tersedia. Respons awam baharu perlu disahkan selepas push. Downloads main `cde0c3e` dan website main `0ed47bf` dipush; deployment Production **7277822300 / success**.
+[Muat turun APK percubaan · 69 MB](https://www.kami.family/downloads/KAMI-Rangkai.apk) · [Lihat panduan pemasangan di website KAMI](https://www.kami.family/?view=tree#android-app)
 
-- [Muat turun melalui website KAMI Rangkai](https://kami-rangkai.vercel.app/?view=tree#android-app)
-- [Muat turun APK 0.27.0+40](https://github.com/aafham/kami-rangkai-downloads/releases/download/android-v0.27.0-40/KAMI-Rangkai.apk)
-- [Nota versi 0.27.0+40](https://github.com/aafham/kami-rangkai-downloads/releases/tag/android-v0.27.0-40)
-- [Manual pengguna lengkap](https://kami-rangkai.vercel.app/manual/)
+## Versi yang tersedia
 
-Preview ini ialah app berasingan, `com.aafham.kami_rangkai_app`. **KAMI Rangkai rasmi 0.27.0/code 738 tersedia kepada tester Closed testing – Alpha sejak 23 Oktober 2026, 19:08 MYT/SGT**, melalui penyenaraian Google Play KAMI Tree yang sama. 737 ialah keluaran terdahulu. US + Malaysia dan senarai 11 tester sama disahkan tanpa perubahan; preview tidak menggantikan package rasmi Play.
+| Saluran | Status pada 28 November 2026 |
+| --- | --- |
+| APK percubaan | **0.27.0+40**, pakej `com.aafham.kami_rangkai_app`. Dipasang sebagai app percubaan berasingan dan boleh digunakan bersama salinan Google Play. |
+| Google Play · Alpha | **0.27.0 (738)** tersedia kepada kumpulan penguji Alpha KAMI Tree sejak 23 Oktober 2026. Kemas kini **0.28.0 (739)** sudah dihantar kepada Google untuk semakan dalam trek Alpha yang sama bagi Malaysia dan Amerika Syarikat. |
 
-## Cara pasang atau kemas kini preview
+Manual Android edisi **0.28.0** menerangkan antara muka dan fungsi baharu untuk keluaran itu. Semak versi KAMI pada telefon untuk memilih arahan yang sepadan. [Buka manual Android 0.28.0 (PDF)](https://www.kami.family/manuals/KAMI-Rangkai-Manual-App.pdf)
 
-1. Muat turun `KAMI-Rangkai.apk` pada telefon Android dan tunggu sehingga selesai.
-2. Buka fail melalui notifikasi muat turun atau aplikasi **Files / Fail**.
-3. Jika diminta Android, benarkan pemasangan daripada pelayar atau aplikasi Fail yang digunakan.
-4. Semak nama **KAMI Rangkai**, kemudian sahkan **Pasang** atau **Kemas kini**. Buka app selepas pemasangan selesai.
+## Pasang atau kemas kini APK percubaan
 
-Muat turun tidak memasang app secara automatik. Untuk kemas kini preview sedia ada, pasang terus di atas preview lama supaya data dan pilihan peribadi dikekalkan. Untuk app rasmi, gunakan Google Play; APK preview ini tidak menggantikannya.
+1. Pada telefon Android, gunakan pautan **Muat turun APK percubaan** di atas.
+2. Selepas muat turun selesai, buka `KAMI-Rangkai.apk` daripada notifikasi muat turun atau aplikasi **Fail**.
+3. Jika diminta, benarkan pemasangan daripada pelayar atau aplikasi Fail yang anda gunakan untuk membuka APK.
+4. Semak nama **KAMI Rangkai** dan tekan **Pasang** untuk pemasangan pertama. Untuk salinan percubaan sedia ada, tekan **Kemas kini** supaya pilihan setempat dikekalkan.
+5. Selepas pemasangan selesai, tekan **Buka**. Jika Android melaporkan masalah tandatangan, simpan salinan app sedia ada dan catat mesej ralat untuk semakan pembangun.
 
-**Jika terdapat ralat tandatangan atau kemas kini gagal, jangan uninstall atau padam data app.** Simpan mesej ralat dan hubungi pembangun untuk semakan.
+## Semak fail APK
 
-## Semakan fail
-
-SHA-256 untuk APK **0.27.0+40**:
+Fail `KAMI-Rangkai.apk` untuk **0.27.0+40** berukuran **68,961,250 bait**. Nilai SHA-256 ialah
 
 ```text
 0f2e81b64bf3d2b02be81a764a5d9ab5b8e5576239e5f74897a391068572bb51
 ```
 
-[Muat turun fail checksum](https://github.com/aafham/kami-rangkai-downloads/releases/download/android-v0.27.0-40/SHA256SUMS.txt).
-
-Edaran ini menggunakan APK release bertandatangan yang sudah diuji pada POCO dan emulator. Tiada binaan APK atau full test app baharu dibuat untuk menerbitkan semula artifak yang sama. Muat turun penuh daripada pautan website memberikan HTTP 200, 68,961,250 bait dan SHA-256 tepat seperti di atas. Ini pengesahan fail, bukan ujian pemasangan semula melalui browser.
-
-APK dan checksum diterbitkan sebagai aset GitHub Releases. Fail APK tidak disimpan dalam sejarah Git. Source metadata kini mengumumkan **Play 0.27.0/738 dan preview 0.27.0/40** selepas ketersediaan Alpha disahkan; respons awam baharu perlu disahkan selepas push.
-
-**Pembersihan GitHub Releases:** aset APK lama 0.22.2+29 dan 0.25.1+33 serta checksum berkaitan dibuang selepas pengesahan keluaran baharu: **246,089,239 bait APK + 168 bait checksum**. Rekod versi terdahulu dikekalkan sebagai sejarah; pautan aset lama tidak lagi menjadi muat turun aktif. Pembersihan setempat belum dilaksanakan: automatic approval review menolak tindakan dengan sebab “blocked by policy”, tanpa butiran lanjut. **0 fail dipadam; semua 57 fail kekal (43 APK dan 14 .idsig, sekitar 3.57 GB).** Tiada kaedah alternatif digunakan untuk memintas sekatan.
+APK dan fail semakan disimpan dalam GitHub Releases. Keluaran percubaan ini diterbitkan pada **23 Oktober 2026** selepas versi 0.25.1+33. [Nota keluaran 0.27.0+40](https://github.com/aafham/kami-rangkai-downloads/releases/tag/android-v0.27.0-40) · [Fail SHA256SUMS.txt](https://github.com/aafham/kami-rangkai-downloads/releases/download/android-v0.27.0-40/SHA256SUMS.txt) · [Metadata versi untuk semakan dalam app](app-updates.json)
