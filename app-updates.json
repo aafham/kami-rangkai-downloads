@@ -19,17 +19,17 @@
     },
     "com.aafham.kami_rangkai_app": {
       "latest": {
-        "versionName": "0.27.0",
-        "versionCode": 40,
+        "versionName": "0.28.0",
+        "versionCode": 52,
         "notesMs": [
-          "Semak versi aplikasi melalui Tetapan → Semak kemas kini. Semakan menggunakan internet hanya selepas anda menekan butang.",
-          "Widget Sambutan automatik menggabungkan hari lahir ahli hidup dan ulang tahun pasangan yang kedua-duanya masih hidup, mengikut tarikh terdekat.",
-          "Paparan widget diperbaiki untuk ruang kecil dan tulisan besar. Preview ini dipasang berasingan daripada KAMI Rangkai rasmi melalui Google Play."
+          "Tekan lama nama ahli untuk lihat kedudukannya pada peta, cari pertalian atau ubah simpanan.",
+          "Dalam Sambutan, tekan tajuk bulan untuk melompat ke bulan dan tahun pilihan. Sambutan boleh ditambah ke kalendar telefon sebagai acara tahunan.",
+          "Dalam Tetapan, cari kawalan seperti bahasa, saiz tulisan atau peringatan."
         ],
         "notesEn": [
-          "Check your app version in Settings → Check for updates. The check uses the internet only after you press the button.",
-          "The Auto celebrations widget combines birthdays of living members and anniversaries of couples whose partners are both living, ordered by the nearest date.",
-          "Widget layouts are improved for small spaces and larger text. This preview installs separately from the official KAMI Rangkai app on Google Play."
+          "Touch and hold a member to locate them on the map, find a relationship or update your saved members.",
+          "In Celebrations, tap the month heading to jump to a month and year. Add birthdays and anniversaries to your phone calendar as yearly events.",
+          "In Settings, search for controls such as language, text size or reminders."
         ]
       }
     }

@@ -1,14 +1,14 @@
 # KAMI Rangkai untuk Android
 
-APK percubaan **0.27.0+40** tersedia untuk Android 7 atau lebih baharu. Jika anda memasang KAMI Rangkai melalui Google Play, buka penyenaraian yang sama di Play Store untuk mendapatkan kemas kini rasmi.
+APK percubaan **0.28.0+52** tersedia untuk Android 7 atau lebih baharu. Jika anda memasang KAMI Rangkai melalui Google Play, buka penyenaraian yang sama di Play Store untuk mendapatkan kemas kini rasmi.
 
-[Muat turun APK percubaan · 69 MB](https://www.kami.family/downloads/KAMI-Rangkai.apk) · [Lihat panduan pemasangan di website KAMI](https://www.kami.family/?view=tree#android-app)
+[Muat turun APK percubaan · 70 MB](https://github.com/aafham/kami-rangkai-downloads/releases/download/android-v0.28.0-52/KAMI-Rangkai.apk) · [Lihat panduan pemasangan di website KAMI](https://www.kami.family/?view=tree#android-app)
 
 ## Versi yang tersedia
 
 | Saluran | Status pada 28 November 2026 |
 | --- | --- |
-| APK percubaan | **0.27.0+40**, pakej `com.aafham.kami_rangkai_app`. Dipasang sebagai app percubaan berasingan dan boleh digunakan bersama salinan Google Play. |
+| APK percubaan | **0.28.0+52**, pakej `com.aafham.kami_rangkai_app`. Dipasang sebagai app percubaan berasingan dan boleh digunakan bersama salinan Google Play. |
 | Google Play · Alpha | **0.27.0 (738)** tersedia kepada kumpulan penguji Alpha KAMI Tree sejak 23 Oktober 2026. Kemas kini **0.28.0 (739)** sudah dihantar kepada Google untuk semakan dalam trek Alpha yang sama bagi Malaysia dan Amerika Syarikat. |
 
 Manual Android edisi **0.28.0** menerangkan antara muka dan fungsi baharu untuk keluaran itu. Semak versi KAMI pada telefon untuk memilih arahan yang sepadan. [Buka manual Android 0.28.0 (PDF)](https://www.kami.family/manuals/KAMI-Rangkai-Manual-App.pdf)
@@ -23,10 +23,10 @@ Manual Android edisi **0.28.0** menerangkan antara muka dan fungsi baharu untuk 
 
 ## Semak fail APK
 
-Fail `KAMI-Rangkai.apk` untuk **0.27.0+40** berukuran **68,961,250 bait**. Nilai SHA-256 ialah
+Fail `KAMI-Rangkai.apk` untuk **0.28.0+52** berukuran **70,366,521 bait**. Nilai SHA-256 ialah
 
 ```text
-0f2e81b64bf3d2b02be81a764a5d9ab5b8e5576239e5f74897a391068572bb51
+a303a760f805068c07027b6352e170effffd2b2d0b0d3e9b0c471affce9c5b95
 ```
 
-APK dan fail semakan disimpan dalam GitHub Releases. Keluaran percubaan ini diterbitkan pada **23 Oktober 2026** selepas versi 0.25.1+33. [Nota keluaran 0.27.0+40](https://github.com/aafham/kami-rangkai-downloads/releases/tag/android-v0.27.0-40) · [Fail SHA256SUMS.txt](https://github.com/aafham/kami-rangkai-downloads/releases/download/android-v0.27.0-40/SHA256SUMS.txt) · [Metadata versi untuk semakan dalam app](app-updates.json)
+APK dan fail semakan disimpan dalam GitHub Releases. Keluaran percubaan ini diterbitkan pada **28 November 2026** dan boleh mengemas kini preview 0.27.0+40 yang telah dipasang. [Nota keluaran 0.28.0+52](https://github.com/aafham/kami-rangkai-downloads/releases/tag/android-v0.28.0-52) · [Fail SHA256SUMS.txt](https://github.com/aafham/kami-rangkai-downloads/releases/download/android-v0.28.0-52/SHA256SUMS.txt) · [Metadata versi untuk semakan dalam app](app-updates.json)
