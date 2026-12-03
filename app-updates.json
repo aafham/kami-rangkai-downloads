@@ -19,17 +19,17 @@
     },
     "com.aafham.kami_rangkai_app": {
       "latest": {
-        "versionName": "0.28.0",
-        "versionCode": 52,
+        "versionName": "0.29.0",
+        "versionCode": 55,
         "notesMs": [
-          "Tekan lama nama ahli untuk lihat kedudukannya pada peta, cari pertalian atau ubah simpanan.",
-          "Dalam Sambutan, tekan tajuk bulan untuk melompat ke bulan dan tahun pilihan. Sambutan boleh ditambah ke kalendar telefon sebagai acara tahunan.",
-          "Dalam Tetapan, cari kawalan seperti bahasa, saiz tulisan atau peringatan."
+          "Utama dan Sambutan mengira hari hingga hari lahir dan ulang tahun mengikut tarikh tempatan.",
+          "Semak acara daripada paparan semasa atau seluruh keluarga sebelum menambah sambutan tahunan ke kalendar.",
+          "Kad ahli dalam kenangan menjelaskan umur. Kenangan mempunyai kapsyen baharu pada foto keluarga."
         ],
         "notesEn": [
-          "Touch and hold a member to locate them on the map, find a relationship or update your saved members.",
-          "In Celebrations, tap the month heading to jump to a month and year. Add birthdays and anniversaries to your phone calendar as yearly events.",
-          "In Settings, search for controls such as language, text size or reminders."
+          "Home and Celebrations count the days to birthdays and anniversaries using local dates.",
+          "Review events from the current view or the whole family before adding yearly celebrations to your calendar.",
+          "Memorial cards clarify ages. Memories includes descriptive captions for family photos."
         ]
       }
     }
